@@ -119,6 +119,13 @@ def publicar_story(user_id: str, url_imagem: str) -> str:
     return post(f"{user_id}/media_publish", creation_id=cid)["id"]
 
 
+def publicar_reel(user_id: str, url_video: str, legenda: str) -> str:
+    """Publica um vídeo MP4 (9:16 em URL pública) como Reel. Retorna o id da mídia."""
+    cid = post(f"{user_id}/media", video_url=url_video, media_type="REELS", caption=legenda)["id"]
+    esperar_container(cid, limite_s=300)
+    return post(f"{user_id}/media_publish", creation_id=cid)["id"]
+
+
 def permalink(media_id: str) -> str:
     return get(media_id, fields="permalink").get("permalink", "")
 

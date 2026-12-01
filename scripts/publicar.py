@@ -41,6 +41,11 @@ def imagens(arq: Path) -> list[Path]:
     return sorted(pasta.glob("*.jpg"))
 
 
+def video_reel(arq: Path) -> Path | None:
+    vid = RAIZ / "saida" / arq.parent.name / arq.stem / "reel.mp4"
+    return vid if vid.exists() else None
+
+
 def url_publica(img: Path) -> str:
     base = CONFIG.get("midia_base_url", "").rstrip("/")
     if not base:
@@ -53,7 +58,8 @@ def checar_url(u: str) -> bool:
     try:
         req = urllib.request.Request(u, method="HEAD")
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status == 200 and "image" in r.headers.get("Content-Type", "")
+            ctype = r.headers.get("Content-Type", "")
+            return r.status == 200 and ("image" in ctype or "video" in ctype)
     except Exception:
         return False
 
@@ -101,13 +107,20 @@ def main():
         return
 
     quando, arq, post = candidatos[0]
-    imgs = imagens(arq)
-    if not imgs:
-        raise SystemExit(f"{arq.stem}: nenhuma imagem em saida/ — rode o render.py.")
-    urls = [url_publica(i) for i in imgs]
+    eh_reel = post.get("tipo") == "reel"
+    if eh_reel:
+        vid = video_reel(arq)
+        if not vid:
+            raise SystemExit(f"{arq.stem}: nenhum reel.mp4 em saida/ — rode o gerar_reel.py.")
+        arqs = [vid]
+    else:
+        arqs = imagens(arq)
+        if not arqs:
+            raise SystemExit(f"{arq.stem}: nenhuma imagem em saida/ — rode o render.py.")
+    urls = [url_publica(i) for i in arqs]
     texto = legenda(post)
 
-    print(f"→ {arq.stem} ({quando:%d/%m %H:%M}) — {len(urls)} imagem(ns)")
+    print(f"→ {arq.stem} ({quando:%d/%m %H:%M}) — {len(urls)} {'vídeo' if eh_reel else 'imagem(ns)'}")
     fora = [u for u in urls if not checar_url(u)]
     if fora:
         msg = f"{len(fora)} imagem(ns) sem acesso público ainda (ex.: {fora[0]})."
@@ -146,7 +159,9 @@ def main():
         print(f"✓ já publicado anteriormente no Instagram (evitada duplicidade): {post.get('permalink', mid)}")
         return
 
-    if len(urls) == 1:
+    if eh_reel:
+        mid = ig.publicar_reel(conta["user_id"], urls[0], texto)
+    elif len(urls) == 1:
         mid = ig.publicar_imagem(conta["user_id"], urls[0], texto)
     else:
         mid = ig.publicar_carrossel(conta["user_id"], urls, texto)
