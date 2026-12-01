@@ -15,7 +15,8 @@ Leia primeiro: README.md, config.json e fontes/material-do-produtor.md (regras d
 - Se a pasta da nova semana já existir com posts, NÃO sobrescreva: só gere a prévia dela e avise.
 
 ## 2. Escrever os 7 posts (conteudo/<segunda>/NN-slug.json)
-- Datas: segunda a domingo da semana. Hora "19:30" (sábado "11:30"). "status": "rascunho". "tipo": "carrossel".
+- Datas: segunda a domingo da semana. Hora "19:30" (sábado "11:30"). "status": "rascunho".
+- Formatos: 5 ou 6 posts com `"tipo": "carrossel"` e **1 ou 2 posts com `"tipo": "reel"`** (ex.: quarta e/ou sexta-feira, em receitas rápidas ou dicas de alto apelo para atrair novas seguidoras). Nos posts `"tipo": "reel"`, adapte o texto da legenda (troque "👉 Arrasta pro lado" por "👉 Assista até o final").
 - Mix: 5 ou 6 com "pilar": "receita" e 1 ou 2 com "pilar": "dica" (dica sempre ligada à introdução alimentar: texturas, cortes, congelamento, alergênicos, recusa alimentar, quantidade, etc.). Nada de maternidade genérica, lancheira escolar ou outros produtos (regra do produtor: 90% receitas para bebês 6m+, 10% dicas relacionadas).
 - NÃO repita receitas: leia os títulos de todas as semanas anteriores e escolha pratos diferentes. Varie: café da manhã, almoço completo, jantar, lanches, frutas, papinhas salgadas amassadas, BLW.
 - Estrutura de cada post (5 slides): capa (selo "A partir de 6 meses", emoji grande, título curto e chamativo, subtítulo) → ingredientes (tipo "lista", itens com emoji) → modo de preparo (tipo "passos", 4-5 passos) → "dica" ou "alerta" (segurança, conservação ou variação) → {"tipo": "cta"}. Campos "titulo_curto" (até ~28 caracteres) e "slides" como nos exemplos. Use <b>…</b> para destacar.
@@ -27,7 +28,8 @@ Sem sal e sem açúcar (nem mel, açúcar mascavo, rapadura, adoçante); nada de
 
 ## 4. Gerar as artes e revisar
 - Rode: .venv/bin/python scripts/render.py conteudo/<segunda>
-- Revise visualmente os PNGs gerados em saida/<segunda>/<post>/. Corrija texto cortado, títulos longos demais ou emoji estranho e renderize de novo se necessário.
+- Para cada post marcado com `"tipo": "reel"`, rode também: `.venv/bin/python scripts/gerar_reel.py saida/<segunda>/<post>` para gerar o `reel.mp4`.
+- Revise visualmente os JPGs gerados em saida/<segunda>/<post>/. Corrija texto cortado, títulos longos demais ou emoji estranho e renderize de novo se necessário.
 
 ## 5. NÃO aprovar, NÃO publicar, NÃO fazer git push
 Os posts ficam como "rascunho". Quem aprova é o dono. Não rode aprovar.py, publicar.py nem git push. Pode fazer git commit local dos rascunhos se quiser, mas sem push.
