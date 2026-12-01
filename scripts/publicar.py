@@ -123,6 +123,29 @@ def main():
     conta = ig.eu()
     if conta["username"].lower() != CONFIG["perfil"].lstrip("@").lower():
         raise SystemExit(f"Token é da conta @{conta['username']}, esperado {CONFIG['perfil']}. Abortado.")
+
+    # Proteção anti-duplicidade: se a Meta já publicou esse post (ex.: falha após publish), não republica.
+    primeira_linha = texto.splitlines()[0].strip()
+    try:
+        recentes = ig.get(f"{conta['user_id']}/media", fields="id,caption,permalink", limit=10).get("data", [])
+        duplicado = next(
+            (m for m in recentes if (m.get("caption") or "").splitlines()[:1] == [primeira_linha]),
+            None,
+        )
+    except ig.ErroInstagram:
+        duplicado = None
+
+    if duplicado:
+        mid = duplicado["id"]
+        post["status"] = "publicado"
+        post["publicado_em"] = datetime.now(FUSO).isoformat(timespec="seconds")
+        post["ig_media_id"] = mid
+        if duplicado.get("permalink"):
+            post["permalink"] = duplicado["permalink"]
+        salvar(arq, post)
+        print(f"✓ já publicado anteriormente no Instagram (evitada duplicidade): {post.get('permalink', mid)}")
+        return
+
     if len(urls) == 1:
         mid = ig.publicar_imagem(conta["user_id"], urls[0], texto)
     else:
