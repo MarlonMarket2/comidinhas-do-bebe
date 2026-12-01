@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px;
+    height: 1920px;
+    background: {{ cores.creme }};
+    color: {{ cores.texto }};
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 64px 110px;
+  }
+  .topo {
+    text-align: center;
+    width: 100%;
+  }
+  .selo {
+    display: inline-block;
+    background: {{ cores.terracota }};
+    color: #fff;
+    font-size: 34px;
+    font-weight: 700;
+    padding: 16px 36px;
+    border-radius: 999px;
+    letter-spacing: 0.4px;
+    margin-bottom: 24px;
+  }
+  .subtitulo {
+    font-size: 38px;
+    font-weight: 600;
+    color: {{ cores.verde }};
+  }
+  .moldura {
+    background: #fff;
+    border: 6px solid {{ cores.areia }};
+    border-radius: 36px;
+    padding: 24px;
+    box-shadow: 0 24px 56px rgba(59, 47, 42, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 940px;
+    max-height: 1120px;
+  }
+  .moldura img {
+    max-width: 890px;
+    max-height: 1070px;
+    border-radius: 20px;
+    object-fit: contain;
+    display: block;
+  }
+  .rodape {
+    width: 100%;
+    background: {{ cores.areia }};
+    border-radius: 28px;
+    padding: 36px 40px;
+    text-align: center;
+  }
+  .cta {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: {{ cores.texto }};
+    margin-bottom: 14px;
+  }
+  .perfil {
+    font-size: 28px;
+    font-weight: 600;
+    color: {{ cores.terracota }};
+  }
+</style>
+</head>
+<body>
+  <div class="topo">
+    <div class="selo">💬 Depoimento Real</div>
+    <div class="subtitulo">Mães que aplicaram as receitas</div>
+  </div>
+
+  <div class="moldura">
+    <img src="{{ img_uri }}" onload="if(this.complete) document.body.dataset.pronto='1'" onerror="document.body.dataset.pronto='1'">
+  </div>
+
+  <div class="rodape">
+    <div class="cta">🎁 Guia gratuito e receitas completas no link da bio</div>
+    <div class="perfil">{{ perfil }}</div>
+  </div>
+
+  <script>
+    window.addEventListener('load', () => { document.body.dataset.pronto = '1'; });
+  </script>
+</body>
+</html>
