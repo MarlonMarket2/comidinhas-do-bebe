@@ -139,42 +139,61 @@ def main():
 
     # Proteção anti-duplicidade: se a Meta já publicou esse post (ex.: falha após publish), não republica.
     primeira_linha = texto.splitlines()[0].strip()
-    try:
-        recentes = ig.get(f"{conta['user_id']}/media", fields="id,caption,permalink", limit=10).get("data", [])
-        duplicado = next(
-            (m for m in recentes if (m.get("caption") or "").splitlines()[:1] == [primeira_linha]),
-            None,
-        )
-    except ig.ErroInstagram:
-        duplicado = None
 
-    if duplicado:
-        mid = duplicado["id"]
+    def buscar_ja_publicado():
+        try:
+            recentes = ig.get(f"{conta['user_id']}/media", fields="id,caption,permalink", limit=10).get("data", [])
+            return next(
+                (m for m in recentes if (m.get("caption") or "").splitlines()[:1] == [primeira_linha]),
+                None,
+            )
+        except ig.ErroInstagram:
+            return None
+
+    def marcar_publicado(mid_existente: str, link_existente: str = "", aviso: str = ""):
         post["status"] = "publicado"
         post["publicado_em"] = datetime.now(FUSO).isoformat(timespec="seconds")
-        post["ig_media_id"] = mid
-        if duplicado.get("permalink"):
-            post["permalink"] = duplicado["permalink"]
+        post["ig_media_id"] = mid_existente
+        if link_existente:
+            post["permalink"] = link_existente
+        else:
+            try:
+                post["permalink"] = ig.permalink(mid_existente)
+            except ig.ErroInstagram:
+                pass
         salvar(arq, post)
-        print(f"✓ já publicado anteriormente no Instagram (evitada duplicidade): {post.get('permalink', mid)}")
+        prefixo = f"{aviso}: " if aviso else ""
+        print(f"✓ {prefixo}{post.get('permalink', mid_existente)}")
+
+    duplicado = buscar_ja_publicado()
+    if duplicado:
+        marcar_publicado(
+            duplicado["id"],
+            duplicado.get("permalink", ""),
+            "já publicado anteriormente no Instagram (evitada duplicidade)",
+        )
         return
 
-    if eh_reel:
-        mid = ig.publicar_reel(conta["user_id"], urls[0], texto)
-    elif len(urls) == 1:
-        mid = ig.publicar_imagem(conta["user_id"], urls[0], texto)
-    else:
-        mid = ig.publicar_carrossel(conta["user_id"], urls, texto)
-
-    post["status"] = "publicado"
-    post["publicado_em"] = datetime.now(FUSO).isoformat(timespec="seconds")
-    post["ig_media_id"] = mid
     try:
-        post["permalink"] = ig.permalink(mid)
+        if eh_reel:
+            mid = ig.publicar_reel(conta["user_id"], urls[0], texto)
+        elif len(urls) == 1:
+            mid = ig.publicar_imagem(conta["user_id"], urls[0], texto)
+        else:
+            mid = ig.publicar_carrossel(conta["user_id"], urls, texto)
     except ig.ErroInstagram:
-        pass
-    salvar(arq, post)
-    print(f"✓ publicado: {post.get('permalink', mid)}")
+        # A Meta às vezes publica o post e retorna HTTP 403/timeout logo em seguida.
+        duplicado = buscar_ja_publicado()
+        if duplicado:
+            marcar_publicado(
+                duplicado["id"],
+                duplicado.get("permalink", ""),
+                "publicado (confirmado após erro transitório da API)",
+            )
+            return
+        raise
+
+    marcar_publicado(mid, aviso="publicado")
 
 
 if __name__ == "__main__":
