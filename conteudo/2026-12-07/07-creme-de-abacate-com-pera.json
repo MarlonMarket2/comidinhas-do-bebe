@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-13",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Creme de abacate",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🥑",
+      "titulo": "Creme de abacate com pera madura",
+      "subtitulo": "Gorduras boas e pronto em 3 minutos sem ir ao fogo"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🥑",
+          "texto": "2 colheres de sopa de <b>abacate maduro</b>"
+        },
+        {
+          "emoji": "🍐",
+          "texto": "½ pera bem madura e macia (sem casca e sem sementes)"
+        },
+        {
+          "emoji": "🍋",
+          "texto": "2 gotinhas de limão (ajuda a não escurecer)"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Amasse o abacate com o garfo até ficar um creme liso",
+        "Raspe a pera bem madura com a colher ou amasse com o garfo",
+        "Misture as duas frutas e pingue 2 gotinhas de limão",
+        "Sirva imediatamente na colherinha para o bebê (ou deixe ele explorar)"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥑",
+      "paragrafos": [
+        "<b>Por que combinar com pera?</b> A pera traz doçura suave e fibras que ajudam o intestino, enquanto o abacate garante gorduras boas essenciais!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Lanchinho rápido, nutritivo e que não precisa nem ligar o fogão! 🥑🍐\n\nO abacate é rico em gorduras saudáveis essenciais para o crescimento do bebê, e misturado com pera madura fica com sabor suave e textura irresistível.\n\n👉 Arrasta pro lado para ver como preparar em 3 minutos.\n\n📌 Salve para aqueles dias em que você precisa de uma opção rápida!\n\n🎁 Baixe o guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#lanchedebebe",
+    "#frutasparabebe",
+    "#semacucar",
+    "#bebede6meses",
+    "#comidadebebe"
+  ]
+}

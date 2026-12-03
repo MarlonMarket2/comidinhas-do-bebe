@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-09",
+  "hora": "19:30",
+  "tipo": "reel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Nuggets caseiro 6m+",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🍗",
+      "titulo": "Nuggets caseiro de frango sem fritura",
+      "subtitulo": "Crocante por fora, macio por dentro e zero ultraprocessado"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍗",
+          "texto": "250 g de <b>peito de frango</b> cru picado"
+        },
+        {
+          "emoji": "🥔",
+          "texto": "1 batata-inglesa pequena cozida e amassada"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "Farelo de aveia para empanar"
+        },
+        {
+          "emoji": "🧄",
+          "texto": "Alho, cebola e páprica doce a gosto"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Processe o frango cru com a batata cozida, alho, cebola e páprica até formar uma pasta",
+        "Com as mãos úmidas, modele em palitos ou formato de nuggets achatados",
+        "Passe no farelo de aveia (não precisa de ovo) e regue com fio de azeite",
+        "Asse a 180 °C (forno ou airfryer) por 18 a 20 minutos, virando na metade",
+        "Verifique se o frango está <b>100% cozido por dentro</b> antes de servir"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "👶",
+      "paragrafos": [
+        "<b>Por que usar batata?</b> A batata amassada deixa o frango super úmido e macio, evitando que fique seco para a gengiva do bebê."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Esqueça os empanados industrializados! Esse nuggets caseiro de frango leva só 4 ingredientes e os bebês amam! 🍗✨\n\nFica macio por dentro graças à batata na massa, não vai sal e pode ser feito tanto no forno quanto na airfryer.\n\n👉 Assista até o final para anotar o passo a passo completo.\n\n📌 Salve este Reel para fazer no jantar de hoje!\n\n🎁 Quer mais ideias saudáveis? O link do guia gratuito está na bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#nuggetscaseiro",
+    "#blw",
+    "#jantarparabebe",
+    "#bebede6meses",
+    "#comidadeverdade"
+  ]
+}

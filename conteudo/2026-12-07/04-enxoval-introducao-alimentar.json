@@ -1,0 +1,68 @@
+{
+  "data": "2026-12-10",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "dica",
+  "status": "aprovado",
+  "titulo_curto": "Enxoval da IA",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Salve antes de comprar",
+      "emoji": "🍽️",
+      "titulo": "O que realmente precisa para a introdução alimentar",
+      "subtitulo": "4 itens úteis do dia a dia (e o que não precisa gastar)"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "O básico que funciona",
+      "itens": [
+        {
+          "emoji": "🍽️",
+          "texto": "<b>Pratinho com ventosa:</b> fixa na bandeja e evita o prato voando no chão"
+        },
+        {
+          "emoji": "🥄",
+          "texto": "<b>Colher rasa e macia:</b> de silicone flexível, que não machuca a gengiva"
+        },
+        {
+          "emoji": "🥤",
+          "texto": "<b>Copinho aberto ou 360°:</b> para treinar a água sem bicos de mamadeira"
+        },
+        {
+          "emoji": "👕",
+          "texto": "<b>Babador coletor de silicone:</b> lava em segundos na pia após cada refeição"
+        }
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "titulo": "Onde não gastar à toa",
+      "emoji": "💸",
+      "paragrafos": [
+        "❌ <b>Liquidificador exclusivo / processador de papinha:</b> a comida do bebê deve ser amassada no garfo!<br>❌ <b>Redinhas de alimentação:</b> acumulam bactérias e atrapalham a percepção das texturas."
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🪑",
+      "paragrafos": [
+        "<b>O item nº 1 de segurança:</b> um cadeirão estável com apoio para os pés — postura firme reduz o risco de engasgo.",
+        "Quer saber os modelos que mais recomendo? Fique de olho nos nossos Stories desta semana!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Vai começar a introdução alimentar e está perdida no meio de tanta coisa nas lojas? Calma! Você precisa de muito menos do que parece. 🍽️💛\n\nO segredo é investir só no que traz praticidade real para a rotina (como um pratinho com ventosa que não escorrega e um babador lavável) e fugir de itens que nem são recomendados.\n\n👉 Arrasta pro lado para ver o checklist completo.\n\n📌 Salve este post antes de montar o enxoval de comidinhas!\n\n🎁 E para as receitas do dia a dia, baixe nosso guia gratuito no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#enxovaldobebe",
+    "#dicasdemae",
+    "#blw",
+    "#bebede6meses",
+    "#maternidadereal",
+    "#pratinhodobebe"
+  ]
+}

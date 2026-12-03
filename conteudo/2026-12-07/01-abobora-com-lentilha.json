@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-07",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Abóbora com lentilha",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🎃",
+      "titulo": "Purê rústico de abóbora com lentilha",
+      "subtitulo": "Almoço rico em ferro vegetal e pronto em 20 min"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🎃",
+          "texto": "1 xícara de <b>abóbora cabotiá</b> em cubos"
+        },
+        {
+          "emoji": "🫘",
+          "texto": "3 colheres de sopa de lentilha deixada de molho"
+        },
+        {
+          "emoji": "🧄",
+          "texto": "1 dente de alho amassado e cebola picadinha"
+        },
+        {
+          "emoji": "🫒",
+          "texto": "1 colher de chá de azeite extravirgem"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Escorra a lentilha que ficou de molho por 8 horas e lave bem",
+        "Refogue o alho e a cebola no azeite em <b>fogo baixo</b>",
+        "Junte a lentilha, a abóbora e cubra com água filtrada",
+        "Cozinhe por cerca de 15 a 20 minutos até ambos desmancharem",
+        "Amasse tudo <b>com o garfo</b> para manter textura segura e sirva morno"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🍊",
+      "paragrafos": [
+        "<b>Segredo do ferro:</b> ofereça uma laranjinha ou morango amassado de sobremesa — a vitamina C ajuda na absorção do ferro da lentilha!",
+        "Não precisa de sal: a abóbora cabotiá já deixa o prato naturalmente saboroso."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Quer variar o feijão de todo dia sem perder ferro no pratinho do bebê? Aposte nessa dupla de abóbora com lentilha! 🎃🫘\n\nA lentilha cozinha rápido, é super macia e, quando combinada com o docinho natural da abóbora cabotiá, costuma ter ótima aceitação logo nos primeiros meses.\n\n👉 Arrasta pro lado para ver o modo de preparo.\n\n📌 Salve para testar no almoço desta semana!\n\n🎁 Baixe nosso guia gratuito com 5 receitas práticas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#almocodobebe",
+    "#papinhasalgada",
+    "#bebede6meses",
+    "#ferroparabebe",
+    "#semsal"
+  ]
+}

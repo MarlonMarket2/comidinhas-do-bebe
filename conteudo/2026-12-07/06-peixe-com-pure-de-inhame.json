@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-12",
+  "hora": "11:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Peixe com inhame",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🐟",
+      "titulo": "Peixinho assado com purê de inhame",
+      "subtitulo": "Rico em ômega-3, leve e super macio para o almoço"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🐟",
+          "texto": "1 filé de <b>tilápia ou pescada branca</b> (sem espinhas)"
+        },
+        {
+          "emoji": "🥔",
+          "texto": "2 inhames médios descascados"
+        },
+        {
+          "emoji": "🍋",
+          "texto": "Gotas de limão, alho e ervas frescas"
+        },
+        {
+          "emoji": "🫒",
+          "texto": "1 colher de sopa de azeite extravirgem"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Tempere o filé com limão, alho e ervas e leve ao forno (180 °C) com azeite por 15 min",
+        "Cozinhe o inhame até ficar bem macio e amasse apenas com o garfo",
+        "<b>Revise o peixe com os dedos</b> desfiando em lascas para garantir zero espinhas",
+        "Sirva o peixe desfiado ou em lascas grandes junto com o purê de inhame"
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "titulo": "Atenção na oferta",
+      "emoji": "🐟",
+      "paragrafos": [
+        "<b>Cheque sempre as espinhas</b> passando os dedos antes de oferecer ao bebê.",
+        "Peixe é alergênico: na primeira vez, ofereça no almoço (durante o dia) e observe o bebê nas horas seguintes."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Peixe na introdução alimentar pode? Pode e deve! É uma das fontes mais ricas em nutrientes para o desenvolvimento do cérebro do bebê. 🐟💛\n\nO segredo é escolher filés leves (como tilápia ou pescada) e revisar com os dedos para ter certeza absoluta de que não há nenhuma espinha.\n\n👉 Arrasta pro lado para ver o preparo com purê de inhame.\n\n📌 Salve para o almoço de sábado!\n\n🎁 Mais receitas seguras no nosso guia gratuito (link na bio).\n\n⚠️ Conteúdo informativo. Se for a primeira oferta de peixe, ofereça de dia e observe. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#almocodobebe",
+    "#peixeparabebe",
+    "#bebede6meses",
+    "#semsal",
+    "#comidadebebe"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-08",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Muffin de frango",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🧁",
+      "titulo": "Muffin salgado de cenoura com frango",
+      "subtitulo": "Fofinho, fácil de segurar e ótimo para congelar"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍗",
+          "texto": "1 xícara de <b>frango cozido</b> e bem desfiado"
+        },
+        {
+          "emoji": "🥕",
+          "texto": "½ cenoura ralada bem fininha"
+        },
+        {
+          "emoji": "🥚",
+          "texto": "2 ovos inteiros"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "3 colheres de sopa de farinha de aveia e salsinha"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Bata os ovos com um garfo em uma tigela",
+        "Misture o frango desfiado, a cenoura ralada, a salsinha e a aveia",
+        "Coloque em forminhas de silicone (ou untadas com azeite)",
+        "Asse em forno preaquecido a 180 °C por cerca de 20 a 25 minutos",
+        "Confirme que estão <b>bem assados por dentro</b> e espere amornar"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥚",
+      "paragrafos": [
+        "<b>Atenção ao ovo:</b> como vai ovo na massa, se for a primeira oferta do bebê, dê durante o dia e observe.",
+        "<b>Praticidade:</b> você pode congelar os muffins prontos em potes fechados por até 30 dias!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Um lanche ou jantar completo que cabe certinho na mão do bebê! 🧁🥕\n\nEsse muffin salgado de cenoura com frango fica super macio, não esfarela fácil e ainda resolve a correria dos dias mais cheios porque pode ser congelado.\n\n👉 Arrasta para conferir os ingredientes.\n\n📌 Salve para fazer uma fornada no fim de semana!\n\n🎁 Mais receitas práticas no nosso guia gratuito (link na bio).\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#blw",
+    "#muffinsalgado",
+    "#lanchedebebe",
+    "#bebede6meses",
+    "#semsal"
+  ]
+}

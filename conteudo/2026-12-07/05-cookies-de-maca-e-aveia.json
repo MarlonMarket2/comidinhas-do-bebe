@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-11",
+  "hora": "19:30",
+  "tipo": "reel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Cookies de maçã",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🍪",
+      "titulo": "Cookies macios de maçã com aveia",
+      "subtitulo": "Sem banana, sem açúcar e cheiro irresistível de canela"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍎",
+          "texto": "1 maçã grande ralada (com bagaço e caldinho)"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "1 xícara de <b>aveia em flocos finos</b>"
+        },
+        {
+          "emoji": "🫒",
+          "texto": "1 colher de sopa de óleo de coco ou azeite"
+        },
+        {
+          "emoji": "✨",
+          "texto": "Pitada de canela em pó"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Cozinhe a maçã ralada por 3 minutinhos em fogo baixo até amolecer",
+        "Misture a maçã morna com a aveia, a canela e o óleo de coco",
+        "Deixe descansar por 5 minutos para a aveia hidratar e dar liga",
+        "Modele disquinhos macios e achatados em forma untada",
+        "Asse a 180 °C por cerca de 15 minutos (não deixe ressecar demais)"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🍎",
+      "paragrafos": [
+        "<b>Textura segura:</b> eles ficam macios como um bolinho achatado — ideais para o bebê segurar e amassar na gengiva!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Quer um lanche docinho sem açúcar e sem usar banana? Esses cookies de maçã com aveia perfumam a casa inteira! 🍎🍪\n\nComo a maçã é levemente cozida antes, o cookie não fica duro e desmancha fácil na boca do bebê.\n\n👉 Assista até o final para pegar todos os detalhes.\n\n📌 Salve este Reel para fazer no lanche da tarde!\n\n🎁 Confira o guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#lanchedebebe",
+    "#semacucar",
+    "#cookiesaudavel",
+    "#bebede6meses",
+    "#blw"
+  ]
+}
