@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Mingau de aveia",
   "slides": [
     {
@@ -68,5 +68,8 @@
     "#semacucar",
     "#bebede6meses",
     "#maternidadereal"
-  ]
+  ],
+  "publicado_em": "2026-12-02T23:40:37-03:00",
+  "ig_media_id": "17998776240022519",
+  "permalink": "https://www.instagram.com/p/DgdzvflAL0I/"
 }
