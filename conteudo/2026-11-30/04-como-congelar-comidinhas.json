@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "dica",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Como congelar papinhas",
   "slides": [
     {
@@ -64,5 +64,8 @@
     "#maespraticas",
     "#bebede6meses",
     "#dicasdemae"
-  ]
+  ],
+  "publicado_em": "2026-12-03T21:20:49-03:00",
+  "ig_media_id": "18127509623007145",
+  "permalink": "https://www.instagram.com/p/DggZ02yjfGY/"
 }
