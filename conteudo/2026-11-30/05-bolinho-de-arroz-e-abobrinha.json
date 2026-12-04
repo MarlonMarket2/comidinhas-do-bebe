@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Bolinho de arroz",
   "slides": [
     {
@@ -67,5 +67,8 @@
     "#jantarparabebe",
     "#bebede6meses",
     "#semsal"
-  ]
+  ],
+  "publicado_em": "2026-12-04T20:31:14-03:00",
+  "ig_media_id": "18158756218534177",
+  "permalink": "https://www.instagram.com/p/Dgi48vKDZ6f/"
 }
