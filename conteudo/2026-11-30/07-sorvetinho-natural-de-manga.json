@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Sorvetinho de manga",
   "slides": [
     {
@@ -62,5 +62,8 @@
     "#semacucar",
     "#dentinhos",
     "#bebede6meses"
-  ]
+  ],
+  "publicado_em": "2026-12-06T19:41:48-03:00",
+  "ig_media_id": "18272717545307396",
+  "permalink": "https://www.instagram.com/p/Dgn84YXjaH4/"
 }
