@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Muffin de frango",
   "slides": [
     {
@@ -67,5 +67,8 @@
     "#lanchedebebe",
     "#bebede6meses",
     "#semsal"
-  ]
+  ],
+  "publicado_em": "2026-12-08T19:45:17-03:00",
+  "ig_media_id": "17915064897596550",
+  "permalink": "https://www.instagram.com/p/DgtG3pclcnu/"
 }
