@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "dica",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Enxoval da IA",
   "slides": [
     {
@@ -64,5 +64,8 @@
     "#bebede6meses",
     "#maternidadereal",
     "#pratinhodobebe"
-  ]
+  ],
+  "publicado_em": "2026-12-10T20:00:55-03:00",
+  "ig_media_id": "17967273123255718",
+  "permalink": "https://www.instagram.com/p/DgySPpyjf0U/"
 }
