@@ -3,7 +3,7 @@
   "hora": "11:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Peixe com inhame",
   "slides": [
     {
@@ -67,5 +67,8 @@
     "#bebede6meses",
     "#semsal",
     "#comidadebebe"
-  ]
+  ],
+  "publicado_em": "2026-12-12T19:51:31-03:00",
+  "ig_media_id": "18082921370729046",
+  "permalink": "https://www.instagram.com/p/Dg3avZ2DRzn/"
 }
