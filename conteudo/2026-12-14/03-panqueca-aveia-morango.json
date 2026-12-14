@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-16",
+  "hora": "19:30",
+  "tipo": "reel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Panqueca de morango",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🍓",
+      "titulo": "Panqueca cor-de-rosa de aveia com morango",
+      "subtitulo": "Sem açúcar, macia e pronta em 10 minutinhos"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍓",
+          "texto": "4 morangos maduros bem lavados e amassados"
+        },
+        {
+          "emoji": "🥚",
+          "texto": "1 ovo inteiro"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "2 colheres de sopa de <b>aveia em flocos finos</b>"
+        },
+        {
+          "emoji": "🫒",
+          "texto": "Fio de azeite ou óleo de coco para untar"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Amasse os morangos com o garfo até virar um purê",
+        "Junte o ovo e a aveia fina e misture bem",
+        "Unte uma frigideira antiaderente em <b>fogo bem baixo</b>",
+        "Coloque colheradas pequenas e doure por cerca de 2 minutos de cada lado",
+        "Confirme que está <b>bem cozida por dentro</b> antes de servir em tiras"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥚",
+      "paragrafos": [
+        "<b>Atenção ao ovo:</b> se for a primeira oferta do bebê, ofereça durante o dia e observe.",
+        "<b>Dica de cor:</b> os morangos deixam a panqueca com uma cor linda que chama a atenção do bebê na hora de comer!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Panqueca cor-de-rosa natural, sem corante e sem açúcar! Os bebês ficam encantados com a cor e o cheirinho! 🍓🥞\n\nLeva só morango, ovo e aveia — fica pronta em menos de 10 minutos para salvar o café da manhã ou o lanche da tarde.\n\n👉 Assista até o final para pegar todos os detalhes.\n\n📌 Salve este Reel para testar amanhã cedo!\n\n🎁 Baixe o guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Se for a primeira oferta de ovo, dê de dia e observe. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#panquecademorango",
+    "#blw",
+    "#cafedamanhadobebe",
+    "#semacucar",
+    "#bebede6meses"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-15",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Bolinho de espinafre",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🥬",
+      "titulo": "Bolinho macio de batata com espinafre",
+      "subtitulo": "Assado, sem fritura e perfeito para o bebê segurar"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🥔",
+          "texto": "2 batatas-inglesas médias cozidas e <b>amassadas</b>"
+        },
+        {
+          "emoji": "🥬",
+          "texto": "½ xícara de folhas de espinafre cozidas e picadinhas"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "3 colheres de sopa de farinha de aveia"
+        },
+        {
+          "emoji": "🫒",
+          "texto": "1 colher de chá de azeite e pitada de cebola ralada"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Escorra bem as folhas de espinafre cozidas e pique bem fininho",
+        "Misture com o purê de batata, a cebola ralada, o azeite e a aveia até dar liga",
+        "Modele em bolinhos achatados ou croquetes do tamanho de um dedo adulto",
+        "Disponha em assadeira untada com fio de azeite",
+        "Asse em forno preaquecido a 180 °C por cerca de 20 minutos, virando na metade"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🌿",
+      "paragrafos": [
+        "<b>Como incluir folhas verdes:</b> picar o espinafre bem miúdo dentro de bolinhos evita que folhas inteiras grudem no céu da boca do bebê."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Seu bebê não aceita folhas verdes no prato? Esse bolinho de batata com espinafre resolve isso de um jeito gostoso e seguro! 🥬🥔\n\nFica macio por dentro, não esfarela fácil e ajuda muito o bebê a treinar a coordenação levando o alimento até a boca.\n\n👉 Arrasta pro lado para anotar os ingredientes.\n\n📌 Salve para fazer no jantar ou lanche da semana!\n\n🎁 Mais receitas práticas no nosso guia gratuito (link na bio).\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#blw",
+    "#espinafre",
+    "#lanchedebebe",
+    "#bebede6meses",
+    "#semsal"
+  ]
+}

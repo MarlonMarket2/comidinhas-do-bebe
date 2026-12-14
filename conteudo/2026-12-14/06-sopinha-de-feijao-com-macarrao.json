@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-19",
+  "hora": "11:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Sopinha de feijão",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🫘",
+      "titulo": "Sopinha grossa de feijão com macarrão",
+      "subtitulo": "Refeição completa, rica em ferro e textura certa"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🫘",
+          "texto": "1 concha de <b>feijão cozido sem sal</b> (com caldo)"
+        },
+        {
+          "emoji": "🍝",
+          "texto": "2 colheres de sopa de macarrão pequeno (conchinha ou ave-maria)"
+        },
+        {
+          "emoji": "🎃",
+          "texto": "2 colheres de sopa de abóbora ou chuchu picadinho"
+        },
+        {
+          "emoji": "🧄",
+          "texto": "1 fio de azeite, alho e salsinha"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Cozinhe o macarrão e os cubinhos de legumes em água até ficarem bem macios",
+        "Junte o feijão cozido (sem sal) com seu caldo e deixe engrossar em fogo baixo",
+        "Amasse levemente os grãos de feijão e os legumes <b>com o garfo</b>",
+        "Finalize com um fio de azeite extravirgem e salsinha picada",
+        "Sirva em textura espessa (que não escorra fácil da colher)"
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "titulo": "Cuidado com a textura",
+      "emoji": "🥄",
+      "paragrafos": [
+        "Evite sopas ralas ou batidas no liquidificador: o bebê precisa sentir os pedacinhos macios e receber calorias concentradas em cada colherada."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Sopinha no jantar pode, desde que seja bem grossinha e sem bater no liquidificador! 🫘🍝\n\nEssa combinação clássica de feijão, macarrão e legumes amassados no garfo sustenta de verdade e traz ferro + energia para o seu bebê.\n\n👉 Arrasta pro lado para ver o ponto certo da textura.\n\n📌 Salve para o jantar de hoje!\n\n🎁 Confira o guia gratuito com 5 receitas práticas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#jantarparabebe",
+    "#sopinhadebebe",
+    "#feijaoparabebe",
+    "#bebede6meses",
+    "#semsal"
+  ]
+}

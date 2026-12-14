@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-17",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "dica",
+  "status": "aprovado",
+  "titulo_curto": "Sinais de prontidão",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Salve antes de começar",
+      "emoji": "👶",
+      "titulo": "Os 4 sinais de que o bebê está pronto para comer",
+      "subtitulo": "Não é só fazer 6 meses — confira o checklist de segurança"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Checklist obrigatório",
+      "itens": [
+        {
+          "emoji": "🪑",
+          "texto": "<b>Senta com mínimo apoio:</b> tronco firme e pescoço estável sem tombar"
+        },
+        {
+          "emoji": "👅",
+          "texto": "<b>Perdeu o reflexo de protrusão:</b> não empurra automaticamente tudo para fora com a língua"
+        },
+        {
+          "emoji": "🖐️",
+          "texto": "<b>Leva objetos à boca:</b> pega brinquedos e leva até a boca com precisão"
+        },
+        {
+          "emoji": "👀",
+          "texto": "<b>Mostra interesse real:</b> acompanha os pais comendo e tenta alcançar o prato"
+        }
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "titulo": "Atenção ao tempo certo",
+      "emoji": "⚠️",
+      "paragrafos": [
+        "Antes dos <b>6 meses completos</b> e sem todos esses sinais juntos, o sistema digestivo e a deglutição do bebê ainda não estão maduros — aumentando o risco de engasgo."
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🩺",
+      "paragrafos": [
+        "<b>Cada bebê tem seu ritmo:</b> se completou 6 meses mas ainda tomba muito no cadeirão, converse com o pediatra antes de iniciar os sólidos."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Seu bebê está chegando perto dos 6 meses? Antes de preparar o primeiro pratinho, você precisa checar esses 4 sinais de prontidão! 👶✅\n\nA idade no calendário é só um dos critérios: o mais importante para evitar engasgos é garantir que o bebê já sustenta bem o tronco e tem coordenação para engolir.\n\n👉 Arrasta pro lado para conferir os 4 sinais.\n\n📌 Salve e compartilhe com quem está nessa fase também!\n\n🎁 Quando o pediatra liberar, baixe nosso guia gratuito de receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#sinaisdeprontidao",
+    "#bebede6meses",
+    "#segurancainfantil",
+    "#blw",
+    "#dicasdemae",
+    "#maternidadereal"
+  ]
+}

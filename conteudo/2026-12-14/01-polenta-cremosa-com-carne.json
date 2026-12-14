@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-14",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Polenta com carne",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🌽",
+      "titulo": "Polenta cremosa com carne moída",
+      "subtitulo": "Almoço caseiro, macio e pronto em 20 minutos"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🌽",
+          "texto": "3 colheres de sopa de <b>fubá mimoso</b>"
+        },
+        {
+          "emoji": "🥩",
+          "texto": "100 g de carne moída magra (patinho)"
+        },
+        {
+          "emoji": "🍅",
+          "texto": "1 tomate maduro sem pele e sem sementes picado"
+        },
+        {
+          "emoji": "🧄",
+          "texto": "Alho, cebola, cheiro-verde e 1 fio de azeite"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Refogue alho e cebola no azeite; junte a carne moída e cozinhe até soltar bem",
+        "Adicione o tomate picado, um pouquinho de água e deixe apurar até formar um molhinho",
+        "Em outra panela, dissolva o fubá em 1½ xícara de água fria para não empelotar",
+        "Cozinhe o fubá em <b>fogo baixo</b>, mexendo sempre, por cerca de 10 minutos",
+        "Sirva a polenta cremosa com o molho de carne por cima"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥣",
+      "paragrafos": [
+        "<b>Textura ideal:</b> deixe a polenta bem molinha para o bebê de 6 meses engolir fácil — se esfriar e endurecer, solte com um pouco de água morna.",
+        "Não precisa de sal nem manteiga: o refogado de tomate e ervas já dá muito sabor!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Quer um almoço diferente do arroz e feijão, super nutritivo e que derrete na boca do bebê? Essa polenta com carne moída é sucesso! 🌽🥩\n\nO fubá cozinha rapidinho e, combinado com o molho caseiro de tomate e carne, garante energia e ferro na mesma refeição.\n\n👉 Arrasta pro lado para ver o passo a passo.\n\n📌 Salve para fazer no almoço ou jantar desta semana!\n\n🎁 Baixe nosso guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#almocodobebe",
+    "#polentacaseira",
+    "#bebede6meses",
+    "#semsal",
+    "#comidadebebe"
+  ]
+}

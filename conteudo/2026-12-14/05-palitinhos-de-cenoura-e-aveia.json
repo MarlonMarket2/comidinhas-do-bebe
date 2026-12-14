@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-18",
+  "hora": "19:30",
+  "tipo": "reel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Palitinhos de cenoura",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🥕",
+      "titulo": "Palitinhos assados de cenoura com aveia",
+      "subtitulo": "Fáceis de segurar, macios por dentro e zero sal"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🥕",
+          "texto": "1 cenoura média cozida até ficar <b>bem macia</b>"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "4 colheres de sopa de aveia em flocos finos"
+        },
+        {
+          "emoji": "🫒",
+          "texto": "1 colher de sopa de azeite extravirgem"
+        },
+        {
+          "emoji": "🌿",
+          "texto": "Orégano ou salsinha desidratada a gosto"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Amasse a cenoura cozida com o garfo até formar um purê",
+        "Misture o azeite, as ervas e vá colocando a aveia até dar ponto de modelar",
+        "Forme palitinhos do tamanho de um dedo adulto",
+        "Coloque em forma untada e asse a 180 °C por cerca de 20 minutos",
+        "Espere amornar e verifique se estão macios ao apertar com os dedos"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥕",
+      "paragrafos": [
+        "<b>Por que fazer assim?</b> A cenoura crua é muito dura e oferece risco de engasgo; em palitinhos assados com aveia, ela fica 100% segura para o bebê!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Cenoura crua nem pensar! Mas transformada nesses palitinhos assados com aveia, ela vira um lanche seguro e delicioso para bebês 6m+! 🥕✨\n\nNão leva ovo, não leva leite e fica no tamanho certinho para a mãozinha do bebê.\n\n👉 Assista até o final para anotar o modo de preparo.\n\n📌 Salve este Reel para testar no lanche da tarde!\n\n🎁 O link do guia gratuito com mais receitas está na bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#blw",
+    "#cenoura",
+    "#lanchedebebe",
+    "#bebede6meses",
+    "#semsal"
+  ]
+}

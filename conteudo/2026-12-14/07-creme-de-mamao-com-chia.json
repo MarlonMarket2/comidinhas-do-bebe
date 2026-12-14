@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-20",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Mamão com chia",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Ajuda o intestino",
+      "emoji": "🥭",
+      "titulo": "Creme de mamão com aveia e chia",
+      "subtitulo": "Natural, sem açúcar e amigo do intestino do bebê"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🧡",
+          "texto": "½ xícara de <b>mamão papaia ou formosa</b> bem maduro"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "1 colher de sopa de aveia em flocos finos"
+        },
+        {
+          "emoji": "🌱",
+          "texto": "1 colher de chá de chia <b>previamente hidratada</b> em 2 colheres de água"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Deixe a chia de molho em 2 colheres de água filtrada por 15 minutos até virar um gel",
+        "Amasse o mamão maduro com o garfo em uma tigela",
+        "Misture a aveia fina e o gel de chia hidratada",
+        "Sirva fresquinho no café da manhã ou lanche da tarde"
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "titulo": "Regra importante da chia",
+      "emoji": "💧",
+      "paragrafos": [
+        "<b>Nunca ofereça chia seca</b> para bebês — hidrate sempre antes e lembre de oferecer bastante água ao longo do dia para ajudar o intestino."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Bebê com intestino mais presinho nos primeiros dias da introdução alimentar? Essa combinação simples ajuda muito! 🧡🌱\n\nO mamão junto com a aveia e a chia bem hidratada traz fibras suaves que dão aquela força natural — e sem nada de açúcar.\n\n👉 Arrasta pro lado para ver o cuidado obrigatório com a chia.\n\n📌 Salve para usar sempre que precisar!\n\n🎁 Baixe nosso guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#intestinodobebe",
+    "#lanchedebebe",
+    "#frutasparabebe",
+    "#bebede6meses",
+    "#semacucar"
+  ]
+}
