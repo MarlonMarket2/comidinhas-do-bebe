@@ -59,7 +59,7 @@ def checar_url(u: str) -> bool:
         req = urllib.request.Request(u, method="HEAD")
         with urllib.request.urlopen(req, timeout=30) as r:
             ctype = r.headers.get("Content-Type", "")
-            return r.status == 200 and ("image" in ctype or "video" in ctype)
+            return r.status == 200 and ("image" in ctype or "video" in ctype or "octet-stream" in ctype)
     except Exception:
         return False
 

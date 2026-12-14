@@ -38,6 +38,15 @@ class TestPublicarReel(unittest.TestCase):
 
         self.assertTrue(publicar.checar_url("https://exemplo.com/reel.mp4"))
 
+    @patch("urllib.request.urlopen")
+    def test_checar_url_aceita_octet_stream_do_github(self, mock_urlopen):
+        resp = MagicMock()
+        resp.status = 200
+        resp.headers = {"Content-Type": "application/octet-stream"}
+        mock_urlopen.return_value.__enter__.return_value = resp
+
+        self.assertTrue(publicar.checar_url("https://raw.githubusercontent.com/u/r/main/reel.mp4"))
+
     @patch("scripts.publicar.ig")
     @patch("scripts.publicar.checar_url", return_value=True)
     def test_publicar_post_tipo_reel(self, mock_checar, mock_ig):
