@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "reel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Panqueca de morango",
   "slides": [
     {
@@ -67,5 +67,8 @@
     "#cafedamanhadobebe",
     "#semacucar",
     "#bebede6meses"
-  ]
+  ],
+  "publicado_em": "2026-12-16T19:47:00-03:00",
+  "ig_media_id": "18352792270250602",
+  "permalink": "https://www.instagram.com/reel/DhBtYHmBud_/"
 }
