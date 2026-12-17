@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "dica",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Sinais de prontidão",
   "slides": [
     {
@@ -63,5 +63,8 @@
     "#blw",
     "#dicasdemae",
     "#maternidadereal"
-  ]
+  ],
+  "publicado_em": "2026-12-17T19:34:54+00:00",
+  "ig_media_id": "18111114341651819",
+  "permalink": "https://www.instagram.com/p/DhD8PCADw8I/"
 }
