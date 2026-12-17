@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-26",
+  "hora": "11:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Suflê de chuchu",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🥣",
+      "titulo": "Suflê leve de chuchu com frango desfiado",
+      "subtitulo": "Fofinho, fácil de engolir e ótimo para o almoço"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🥒",
+          "texto": "1 chuchu médio cozido no vapor e <b>amassado</b>"
+        },
+        {
+          "emoji": "🍗",
+          "texto": "½ xícara de frango cozido e bem desfiado"
+        },
+        {
+          "emoji": "🥚",
+          "texto": "2 ovos inteiros"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "2 colheres de sopa de aveia fina e salsinha"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Escorra bem a água do chuchu amassado para não deixar a massa líquida",
+        "Bata os ovos com um garfo e misture o chuchu, o frango, a aveia e a salsinha",
+        "Coloque em potinhos individuais untados com um fio de azeite",
+        "Asse em forno preaquecido a 180 °C por cerca de 25 minutos",
+        "Confira se o centro está <b>bem assado e firme</b> e sirva morno"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥚",
+      "paragrafos": [
+        "<b>Atenção ao ovo:</b> se for a primeira oferta do bebê, dê no almoço e observe nas horas seguintes.",
+        "<b>Almoço leve pós-festas:</b> textura super macia que desmancha fácil na boca."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Depois da correria das festas, nada melhor que um almoço leve, nutritivo e pronto no forno sem trabalho! 🥒🍗\n\nO chuchu deixa o suflê super úmido e fofinho, ajudando até os bebês mais novos a comerem frango com facilidade.\n\n👉 Arrasta pro lado para ver o modo de preparo.\n\n📌 Salve para o almoço de fim de semana!\n\n🎁 Confira o guia gratuito com 5 receitas práticas no link da bio.\n\n⚠️ Conteúdo informativo. Se for a primeira oferta de ovo, dê de dia e observe. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#almocodobebe",
+    "#chuchu",
+    "#bebede6meses",
+    "#semsal",
+    "#comidadebebe"
+  ]
+}

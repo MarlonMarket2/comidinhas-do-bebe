@@ -1,0 +1,63 @@
+{
+  "data": "2026-12-24",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "dica",
+  "status": "aprovado",
+  "titulo_curto": "Ceia de Natal segura",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Salve para a Ceia 🎄",
+      "emoji": "🍽️",
+      "titulo": "Ceia de Natal do bebê: o que pode e o que evitar",
+      "subtitulo": "Guia rápido para curtir a festa com tranquilidade"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Pode adaptar (sem sal)",
+      "itens": [
+        {
+          "emoji": "🍗",
+          "texto": "<b>Peru ou frango:</b> uma porção assada à parte sem sal e sem molhos prontos"
+        },
+        {
+          "emoji": "🥔",
+          "texto": "<b>Purês e legumes:</b> batata, abóbora, mandioquinha ou arroz sem tempero industrial"
+        },
+        {
+          "emoji": "🍉",
+          "texto": "<b>Frutas da época:</b> banana, pera cozida, kiwi, tangerina sem sementes ou morango"
+        }
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "titulo": "Não ofereça na ceia",
+      "emoji": "🚫",
+      "paragrafos": [
+        "❌ <b>Bacalhau salgado, enchidos e molhos prontos:</b> excesso de sal e conservantes<br>❌ <b>Frutos secos (nozes, amêndoas), passas e frutas cristalizadas:</b> alto risco de engasgo<br>❌ <b>Rabanadas, bolo-rei, sonhos e panetone:</b> açúcar e mel (proibido < 1 ano)"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "💛",
+      "paragrafos": [
+        "<b>Dica prática:</b> leve ou separe uma marmitinha com a comidinha do bebê pronta antes da festa — assim você aproveita a família sem correria!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Hoje é noite de Ceia de Natal — e a dúvida aparece em todas as famílias: o que o bebê pode comer da mesa? 🎄🍽️\n\nCom pequenas adaptações (separar uma porção de carne e legumes sem sal antes de temperar o prato dos adultos) e evitando itens perigosos como nozes, passas e embutidos, tudo fica seguro!\n\n👉 Arrasta pro lado para ver a lista do que evitar.\n\n📌 Salve e mande para os avós e tios antes da ceia!\n\n🎁 O guia gratuito com receitas seguras está no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#nataldobebe",
+    "#ceiadenatal",
+    "#segurancainfantil",
+    "#bebede6meses",
+    "#dicasdemae",
+    "#maternidadereal"
+  ]
+}

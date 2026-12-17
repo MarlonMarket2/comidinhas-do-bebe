@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-22",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Bolinho grão-de-bico",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Rico em ferro",
+      "emoji": "🧆",
+      "titulo": "Bolinho assado de grão-de-bico com cenoura",
+      "subtitulo": "Proteína vegetal, macio e sem fritura"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🧆",
+          "texto": "1 xícara de <b>grão-de-bico cozido</b> (sem pele se preferir)"
+        },
+        {
+          "emoji": "🥕",
+          "texto": "½ cenoura cozida bem macia"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "2 colheres de sopa de farinha de aveia"
+        },
+        {
+          "emoji": "🧄",
+          "texto": "1 fio de azeite, alho e cominho ou salsinha"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Amasse o grão-de-bico cozido e a cenoura <b>com o garfo</b> até formar uma pasta rústica",
+        "Junte o azeite, a salsinha e a farinha de aveia até dar liga para modelar",
+        "Faça bolinhos achatados ou croquetes do tamanho de um dedo adulto",
+        "Asse em forma untada a 180 °C por cerca de 20 minutos, virando na metade",
+        "Espere amornar e confira se está macio por dentro"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "💧",
+      "paragrafos": [
+        "<b>Dica de digestão:</b> deixe o grão-de-bico de molho por 12 horas (trocando a água) antes de cozinhar — reduz gases e melhora a absorção de nutrientes!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Quer variar o feijão com uma opção rica em ferro que o bebê consegue pegar sozinho? Esse bolinho de grão-de-bico é incrível! 🧆🥕\n\nNão leva ovo nem leite, é assado no forno e fica super macio por dentro.\n\n👉 Arrasta pro lado para ver o segredo do molho do grão.\n\n📌 Salve para testar no jantar ou lanche!\n\n🎁 Confira o guia gratuito com mais receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#blw",
+    "#graodebico",
+    "#bebede6meses",
+    "#semsal",
+    "#comidadeverdade"
+  ]
+}

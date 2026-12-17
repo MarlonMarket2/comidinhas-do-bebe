@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-21",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Arroz com abobrinha",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "A partir de 6 meses",
+      "emoji": "🍚",
+      "titulo": "Arroz cremoso de abobrinha com carne",
+      "subtitulo": "Uma panela só, nutritivo e bem molhadinho"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍚",
+          "texto": "3 colheres de sopa de arroz branco ou parboilizado"
+        },
+        {
+          "emoji": "🥩",
+          "texto": "100 g de <b>carne moída magra</b> (patinho)"
+        },
+        {
+          "emoji": "🥒",
+          "texto": "½ abobrinha ralada fina"
+        },
+        {
+          "emoji": "🧄",
+          "texto": "Alho, cebola, salsinha e 1 fio de azeite"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Refogue alho e cebola no azeite em <b>fogo baixo</b> e cozinhe a carne moída",
+        "Junte o arroz lavado e a abobrinha ralada e misture bem",
+        "Cubra com água filtrada (cerca de 1½ xícara) e tampe a panela",
+        "Cozinhe até o arroz ficar <b>bem macio e cremoso</b> (se precisar, ponha mais água)",
+        "Finalize com salsinha picada e sirva morno para o bebê"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🥄",
+      "paragrafos": [
+        "<b>Ponto certo para 6m+:</b> deixe o arroz passar um pouquinho do ponto de adulto — bem macio e úmido, fácil de amassar na gengiva!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Almoço prático em uma panela só para começar a semana sem estresse! 🍚🥒\n\nA abobrinha ralada solta água durante o cozimento e deixa o arroz naturalmente cremoso, ótimo para os bebês que estão aprendendo a mastigar.\n\n👉 Arrasta pro lado para ver o passo a passo.\n\n📌 Salve para fazer no almoço de hoje!\n\n🎁 Baixe nosso guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#almocodobebe",
+    "#comidadebebe",
+    "#bebede6meses",
+    "#semsal",
+    "#rotinadebebe"
+  ]
+}

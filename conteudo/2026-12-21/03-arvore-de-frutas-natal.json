@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-23",
+  "hora": "19:30",
+  "tipo": "reel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Árvore de Natal 6m+",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Especial de Natal 🎄",
+      "emoji": "🎄",
+      "titulo": "Árvore de Natal de frutas segura para bebês",
+      "subtitulo": "Pratinho festivo com cortes seguros a partir de 6 meses"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Frutas e cortes",
+      "itens": [
+        {
+          "emoji": "🥝",
+          "texto": "<b>Kiwi maduro:</b> em fatias finas e macias (folhas da árvore)"
+        },
+        {
+          "emoji": "🍓",
+          "texto": "<b>Morangos maduros:</b> cortados em 4 no comprimento (enfeites)"
+        },
+        {
+          "emoji": "🍌",
+          "texto": "<b>Banana:</b> em palito firme no sentido do comprimento (tronco)"
+        },
+        {
+          "emoji": "🥭",
+          "texto": "<b>Manga ou melão macio:</b> recortado em estrela no topo"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Como montar",
+      "itens": [
+        "Escolha frutas <b>bem maduras e macias</b> (que amassem fácil entre os dedos)",
+        "Arrume as fatias de kiwi em formato de triângulo no pratinho",
+        "Coloque o palito de banana na base fazendo o tronco",
+        "Decore com os pedaços de morango cortados em 4 e a estrela de manga",
+        "Sirva com o bebê sentado e sempre sob supervisão"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "📸",
+      "paragrafos": [
+        "<b>Natal sem estresse:</b> o bebê participa da festa com um prato colorido, lindo para fotos e 100% seguro, sem nada de açúcar!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "O primeiro Natal do seu bebê merece um pratinho especial, colorido e 100% seguro! 🎄🥝🍓\n\nCom frutas bem maduras e nos cortes certos, você monta essa árvore linda em 5 minutos para o bebê aproveitar a festa sem açúcar.\n\n👉 Assista até o final para conferir os cortes seguros.\n\n📌 Salve este Reel para montar na véspera de Natal!\n\n🎁 Baixe nosso guia gratuito de introdução alimentar no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#nataldobebe",
+    "#receitasparabebe",
+    "#blw",
+    "#frutasparabebe",
+    "#bebede6meses",
+    "#semacucar"
+  ]
+}

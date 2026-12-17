@@ -1,0 +1,70 @@
+{
+  "data": "2026-12-27",
+  "hora": "19:30",
+  "tipo": "carrossel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Pera e maçã mornas",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Frutas da época 🍐",
+      "emoji": "🍐",
+      "titulo": "Purê morno de pera com maçã e canela",
+      "subtitulo": "Lanche quentinho de inverno • pronto em 12 min"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍐",
+          "texto": "1 <b>pera madura</b> (Rocha ou outra) sem casca e sementes"
+        },
+        {
+          "emoji": "🍎",
+          "texto": "1 maçã doce sem casca e sem sementes"
+        },
+        {
+          "emoji": "💧",
+          "texto": "2 colheres de sopa de água filtrada"
+        },
+        {
+          "emoji": "✨",
+          "texto": "1 pitada de canela em pó (opcional)"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Corte a pera e a maçã em cubinhos pequenos",
+        "Coloque em panelinha com a água e a canela em <b>fogo baixo</b>, tampada",
+        "Cozinhe por cerca de 8 a 10 minutos até ficarem bem macias",
+        "Amasse <b>com o garfo</b> deixando textura rústica (não bata no liquidificador)",
+        "Espere amornar e sirva na colherinha como lanche quentinho"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🧣",
+      "paragrafos": [
+        "<b>Lanche de inverno:</b> nos dias frios, frutas cozidas morninhas aquecem o bebê e ajudam na aceitação sem precisar de nada de açúcar!"
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Domingo friozinho pede um lanche morno, cheiroso e feito com frutas da época! 🍐🍎\n\nA pera e a maçã cozidas juntas com uma pitada de canela ficam naturalmente docinhas — zero açúcar e textura segura para bebês a partir dos 6 meses.\n\n👉 Arrasta pro lado para ver como preparar em 12 minutos.\n\n📌 Salve para o lanche da tarde desta semana!\n\n🎁 Baixe nosso guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#receitasparabebe",
+    "#lanchedebebe",
+    "#frutasparabebe",
+    "#semacucar",
+    "#bebede6meses",
+    "#comidadebebe"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-25",
+  "hora": "19:30",
+  "tipo": "reel",
+  "pilar": "receita",
+  "status": "aprovado",
+  "titulo_curto": "Panetone de bebê",
+  "slides": [
+    {
+      "tipo": "capa",
+      "selo": "Especial de Natal 🎄",
+      "emoji": "🧁",
+      "titulo": "Mini panetone macio sem açúcar para bebês",
+      "subtitulo": "Perfumado com laranja e maçã • a partir de 6 meses"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ingredientes",
+      "itens": [
+        {
+          "emoji": "🍌",
+          "texto": "1 banana nanica <b>bem madura</b> amassada"
+        },
+        {
+          "emoji": "🥚",
+          "texto": "1 ovo inteiro"
+        },
+        {
+          "emoji": "🍊",
+          "texto": "2 colheres de sopa de suco de laranja + raspas (sem a parte branca)"
+        },
+        {
+          "emoji": "🌾",
+          "texto": "4 colheres de sopa de aveia fina e ½ maçã picadinha (no lugar de passas)"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Modo de preparo",
+      "itens": [
+        "Misture a banana amassada, o ovo, o suco e as raspas de laranja",
+        "Adicione a aveia e a maçã picadinha em cubos bem pequenos (e ½ col. chá de fermento)",
+        "Distribua em forminhas altas de cupcake ou silicone untadas",
+        "Asse a 180 °C por cerca de 20 minutos até dourar e assar bem por dentro",
+        "Espere esfriar e corte em pedaços grandes para o bebê segurar"
+      ]
+    },
+    {
+      "tipo": "dica",
+      "emoji_grande": "🍊",
+      "paragrafos": [
+        "<b>Cheiro real de Natal:</b> as raspas de laranja dão o aroma clássico de panetone sem nada de essência artificial ou açúcar!",
+        "<b>Atenção ao ovo:</b> se for a primeira vez do bebê com ovo, ofereça de dia e observe."
+      ]
+    },
+    {
+      "tipo": "cta"
+    }
+  ],
+  "legenda": "Feliz Natal! 🎄✨ Que tal fazer um mini panetone especial e 100% seguro para o seu bebê comemorar junto com a família?\n\nSem açúcar, sem uvas-passas inteiras e com aquele cheirinho maravilhoso de laranja que lembra panetone de verdade!\n\n👉 Assista até o final para anotar os ingredientes.\n\n📌 Salve este Reel para fazer ainda hoje ou no fim de semana!\n\n🎁 Baixe nosso guia gratuito com 5 receitas no link da bio.\n\n⚠️ Conteúdo informativo. Se for a primeira oferta de ovo, dê de dia e observe. Siga sempre a orientação do pediatra do seu bebê.",
+  "hashtags": [
+    "#introducaoalimentar",
+    "#nataldobebe",
+    "#panetonesaudavel",
+    "#receitasparabebe",
+    "#semacucar",
+    "#bebede6meses",
+    "#blw"
+  ]
+}
