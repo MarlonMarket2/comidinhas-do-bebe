@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "reel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Palitinhos de cenoura",
   "slides": [
     {
@@ -66,5 +66,8 @@
     "#lanchedebebe",
     "#bebede6meses",
     "#semsal"
-  ]
+  ],
+  "publicado_em": "2026-12-18T19:38:25+00:00",
+  "ig_media_id": "18104748323077812",
+  "permalink": "https://www.instagram.com/reel/DhGhYQ9tdCR/"
 }
