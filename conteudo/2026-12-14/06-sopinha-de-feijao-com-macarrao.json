@@ -3,7 +3,7 @@
   "hora": "11:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Sopinha de feijão",
   "slides": [
     {
@@ -67,5 +67,8 @@
     "#feijaoparabebe",
     "#bebede6meses",
     "#semsal"
-  ]
+  ],
+  "publicado_em": "2026-12-19T11:48:05+00:00",
+  "ig_media_id": "18051167234835183",
+  "permalink": "https://www.instagram.com/p/DhIQZ7DjVMZ/"
 }
