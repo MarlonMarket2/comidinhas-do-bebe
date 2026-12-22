@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Bolinho grão-de-bico",
   "slides": [
     {
@@ -66,5 +66,8 @@
     "#bebede6meses",
     "#semsal",
     "#comidadeverdade"
-  ]
+  ],
+  "publicado_em": "2026-12-22T22:37:25+00:00",
+  "ig_media_id": "18133856851895921",
+  "permalink": "https://www.instagram.com/p/DhRJFoTFu2Z/"
 }
