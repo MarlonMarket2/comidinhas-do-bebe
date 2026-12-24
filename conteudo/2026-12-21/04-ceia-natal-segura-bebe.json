@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "carrossel",
   "pilar": "dica",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Ceia de Natal segura",
   "slides": [
     {
@@ -59,5 +59,8 @@
     "#bebede6meses",
     "#dicasdemae",
     "#maternidadereal"
-  ]
+  ],
+  "publicado_em": "2026-12-24T21:04:49+00:00",
+  "ig_media_id": "18086906651340751",
+  "permalink": "https://www.instagram.com/p/DhWIEnvCQsS/"
 }
