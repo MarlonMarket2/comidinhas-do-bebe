@@ -3,7 +3,7 @@
   "hora": "19:30",
   "tipo": "reel",
   "pilar": "receita",
-  "status": "aprovado",
+  "status": "publicado",
   "titulo_curto": "Panetone de bebê",
   "slides": [
     {
@@ -67,5 +67,8 @@
     "#semacucar",
     "#bebede6meses",
     "#blw"
-  ]
+  ],
+  "publicado_em": "2026-12-25T20:59:33+00:00",
+  "ig_media_id": "18188218945442664",
+  "permalink": "https://www.instagram.com/reel/DhYsQp2thJ-/"
 }
